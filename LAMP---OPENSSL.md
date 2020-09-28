@@ -19,15 +19,15 @@ OpenSSL 1.0.2k-fips  26 Jan 2017
  
 설치전 필수 설치
 
-# yum install perl gcc
+[root@localhost ~]# yum install perl gcc
 
 기존 설치된 위치 확인
 
-# which openssl
+[root@localhost ~]# which openssl
 
 /usr/bin/openssl
  
-2. Openssl 최신버전 설치
+## 2. Openssl 최신버전 설치
 
 openssl 다운로드사이트에 접속
 
@@ -35,20 +35,20 @@ https://www.openssl.org/source/
 
 최신 버전 다운로드 링크를 복사한 뒤
 
-# cd /usr/local/src
+[root@localhost ~]# cd /usr/local/src
 
-# wget https://www.openssl.org/source/openssl-1.1.1h.tar.gz 
-  (해당링크는 항상바뀌니 직접 사이트에 접속후 링크 복사)
+[root@localhost src]# wget https://www.openssl.org/source/openssl-1.1.1h.tar.gz 
+                         (해당링크는 항상바뀌니 직접 사이트에 접속후 링크 복사)
 
-# tar -xvzf openssl-1.1.1h.tar.gz
+[root@localhost src]# tar -xvzf openssl-1.1.1h.tar.gz
 
-# cd openssl-1.1.1h
+[root@localhost src]# cd openssl-1.1.1h
 
-# ./config --prefix=/usr/local/ssl --openssldir=/usr/local/ssl shared
+[root@localhost openssl-1.1.1h]# ./config --prefix=/usr/local/ssl --openssldir=/usr/local/ssl shared
 
-# make
+[root@localhost openssl-1.1.1h]# make
 
-# make install
+[root@localhost openssl-1.1.1h]# make install
 
 3. 기존 openssl 이름 변경
 # mv /usr/bin/openssl /usr/bin/openssl1.0.2k
