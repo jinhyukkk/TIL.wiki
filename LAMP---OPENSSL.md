@@ -50,26 +50,26 @@ https://www.openssl.org/source/
 
 [root@localhost openssl-1.1.1h]# make install
 
-##3. 기존 openssl 이름 변경
+## 3. 기존 openssl 이름 변경
 # mv /usr/bin/openssl /usr/bin/openssl1.0.2k
 
-4. 새로 설치한 버전 심볼릭 링크 생성
+## 4. 새로 설치한 버전 심볼릭 링크 생성
 # ln -s /usr/local/ssl/bin/openssl /usr/bin/openssl
 
-5. 새로 설치한 라이브러리 등록
+## 5. 새로 설치한 라이브러리 등록
 
 # vi /etc/ld.so.conf.d/openssl-1.1.1h.conf (새로운파일 생성)
 
 /usr/local/ssl/lib
 
-6. 동적 링크 생성
+## 6. 동적 링크 생성
 # ldconfig -v
  
 
 openssl 업데이트 완료
 
 
-7. 새로 설치된 openssl을 위한 실행 환경 등록
+## 7. 새로 설치된 openssl을 위한 실행 환경 등록
 
 [root@localhost ~]# vi /etc/profile.d/openssl.sh
 
@@ -79,14 +79,14 @@ export OPENSSL_PATH
 PATH=$PATH:$OPENSSL_PATH
 export PATH
 
-7.1  위에 만든 쉘스크립트를 실행해서 $PATH에 등록
+## 7.1  위에 만든 쉘스크립트를 실행해서 $PATH에 등록
 
 [root@localhost ~]# chmod +x /etc/profile.d/openssl.sh
 [root@localhost ~]# source /etc/profile.d/openssl.sh
 [root@localhost ~]# echo $PATH
 [root@localhost ~]# which openssl
 
-8. Testing
+## 8. Testing
 
 [root@localhost ~]# openssl version -a
 OpenSSL 1.1.1h  22 Sep 2020
