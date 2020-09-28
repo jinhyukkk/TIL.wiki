@@ -2,6 +2,8 @@
 
 openssl 업데이트 → mysql설치 → apache설치 → php설치
 
+***
+
  
 openssl은 os를 minimal로 설치하더라도 반드시 설치가 되어있다.
 
