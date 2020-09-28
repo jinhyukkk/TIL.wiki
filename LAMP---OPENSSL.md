@@ -1,6 +1,6 @@
 # Openssl 설치
 
-> openssl 업데이트 → mysql설치 → apache설치 → php설치
+> openssl 업데이트 → apache설치 → php설치 → mysql설치
 
 ***
 
