@@ -38,6 +38,7 @@ https://www.openssl.org/source/
 [root@localhost ~]# cd /usr/local/src
 
 [root@localhost src]# wget https://www.openssl.org/source/openssl-1.1.1h.tar.gz 
+
 (해당링크는 항상바뀌니 직접 사이트에 접속후 링크 복사)
 
 [root@localhost src]# tar -xvzf openssl-1.1.1h.tar.gz
@@ -91,13 +92,21 @@ export PATH
 ## 8. Testing
 
 [root@localhost ~]# openssl version -a
+
 OpenSSL 1.1.1h  22 Sep 2020
+
 built on: Thu Sep 24 13:06:43 2020 UTC
+
 platform: linux-x86_64
+
 options:  bn(64,64) rc4(16x,int) des(int) idea(int) blowfish(ptr) 
+
 compiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_USE_NODELETE -DL_ENDIAN -DOPENSSL_PIC -DOPENSSL_CPUID_OBJ -DOPENSSL_IA32_SSE2 -DOPENSSL_BN_ASM_MONT -DOPENSSL_BN_ASM_MONT5 -DOPENSSL_BN_ASM_GF2m -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DKECCAK1600_ASM -DRC4_ASM -DMD5_ASM -DAESNI_ASM -DVPAES_ASM -DGHASH_ASM -DECP_NISTZ256_ASM -DX25519_ASM -DPOLY1305_ASM -DNDEBUG
+
 OPENSSLDIR: "/usr/local/ssl"
+
 ENGINESDIR: "/usr/local/ssl/lib/engines-1.1"
+
 Seeding source: os-specific
 
 
