@@ -38,7 +38,7 @@ https://www.openssl.org/source/
 [root@localhost ~]# cd /usr/local/src
 
 [root@localhost src]# wget https://www.openssl.org/source/openssl-1.1.1h.tar.gz 
-                         (해당링크는 항상바뀌니 직접 사이트에 접속후 링크 복사)
+(해당링크는 항상바뀌니 직접 사이트에 접속후 링크 복사)
 
 [root@localhost src]# tar -xvzf openssl-1.1.1h.tar.gz
 
