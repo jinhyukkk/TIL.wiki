@@ -1,56 +1,42 @@
-설치 순서
+### Openssl 설치
 
 openssl 업데이트 → mysql설치 → apache설치 → php설치
 
  
-사용버전정리
+openssl은 os를 minimal로 설치하더라도 반드시 설치가 되어있다.
 
-centOS 7	openssl	pcre	apache	apr	apr-util	mysql	php
-1810	1.1.1h	8.43	2.4.38	1.6.5	1.6.1	8.0.15	7.3.3
- 
-
-openssl은 os를 minimal로 설치하더라도 반드시 설치가 되어있습니다.
-
-그래서 사실 os를 설치하자마자 바로 업데이트해주면 좋은게 openssl입니다.
+그래서 사실 os를 설치하자마자 바로 업데이트해주면 좋은게 openssl이다.
 
  
-1. Openssl 버전확인
+## 1. Openssl 버전확인
 
-_openssl version_
+> # openssl version
 
 OpenSSL 1.0.2k-fips  26 Jan 2017
 
-다행이 centos7는 19년 12월까지 업데이트를 약속받은 1.0.2 가 받아져있어서 굳이 업데이트할 필요는 없지만..
-
-그래도 업데이트해보겠습니다.
-
  
-
 설치전 필수 설치
 
 # yum install perl gcc
 
- 
+기존 설치된 위치 확인
 
 # which openssl
 
 /usr/bin/openssl
-
-그전에 which로 기존설치위치를 알아봤습니다. 참고만 하시고,
-
  
+2. Openssl 최신버전 설치
 
-우선 openssl 다운로드사이트에 접속합니다.
+openssl 다운로드사이트에 접속
 
 https://www.openssl.org/source/
 
-이 글 작성기준 최신버전이 1.1.1h 입니다. 해당다운로드 링크를 복사한뒤
-
- 2. Openssl 최신버전 설치
+최신 버전 다운로드 링크를 복사한 뒤
 
 # cd /usr/local/src
 
-# wget https://www.openssl.org/source/openssl-1.1.1h.tar.gz (해당링크는 항상바뀌니 사이트에 접속후 링크를 따도록하세요)
+# wget https://www.openssl.org/source/openssl-1.1.1h.tar.gz 
+  (해당링크는 항상바뀌니 직접 사이트에 접속후 링크 복사)
 
 # tar -xvzf openssl-1.1.1h.tar.gz
 
@@ -62,69 +48,23 @@ https://www.openssl.org/source/
 
 # make install
 
- 
-
- 5. 새로 설치한 라이브러리 등록
-
-# vi /etc/ld.so.conf.d/openssl-1.1.1h.conf (새로운파일 생성입니다)
-
-/usr/local/ssl/lib
-
-6. 동적 링크 생성
-# ldconfig -v
-
- 
-
-아래2개는 필수는 아니지만 접근성을 위해 해두면 좋습니다.
-
-# ln -s /usr/local/ssl/lib/libssl.so.1.1 /usr/lib64/libssl.so.1.1
-
-# ln -s /usr/local/ssl/lib/libcrypto.so.1.1 /usr/lib64/libcrypto.so.1.1
-
- 
-
- 
-
-§ 아래2개도 필수까진 아닙니다.
-
-기존버전을 엄밀히 주사용으로 두고 싶다면 아래는 스킵하셔도됩니다.
-
 3. 기존 openssl 이름 변경
 # mv /usr/bin/openssl /usr/bin/openssl1.0.2k
 
 4. 새로 설치한 버전 심볼릭 링크 생성
 # ln -s /usr/local/ssl/bin/openssl /usr/bin/openssl
 
+5. 새로 설치한 라이브러리 등록
+
+# vi /etc/ld.so.conf.d/openssl-1.1.1h.conf (새로운파일 생성)
+
+/usr/local/ssl/lib
+
+6. 동적 링크 생성
+# ldconfig -v
  
 
-업데이트된 openssl버전을 확인합니다.
-
-# openssl version
-
-OpenSSL 1.1.1b  26 Feb 2019
-
- 
-
-§를 적용시키지 않았다면
-
-# openssl version
-
-OpenSSL 1.0.2k-fips  26 Jan 2017
-
-# /usr/local/ssl/bin/openssl version
-
-OpenSSL 1.1.1b  26 Feb 2019
-
- 
- 
-
-openssl 업데이트가 완료되었습니다.
-
-
-
-출처: https://blanche-star.tistory.com/entry/APM-설치-openssl-최신버전설치소스설치-shared설치?category=838270 [순백염소]
-
-
+openssl 업데이트 완료
 
 
 7. 새로 설치된 openssl을 위한 실행 환경 등록
@@ -146,8 +86,16 @@ export PATH
 
 8. Testing
 
-openssl version -a
-
-OpenSSL 1.1.1a 20 Nov 2018
-built on: Thu Nov 22 04:36:16 2018 UTC
+[root@localhost ~]# openssl version -a
+OpenSSL 1.1.1h  22 Sep 2020
+built on: Thu Sep 24 13:06:43 2020 UTC
 platform: linux-x86_64
+options:  bn(64,64) rc4(16x,int) des(int) idea(int) blowfish(ptr) 
+compiler: gcc -fPIC -pthread -m64 -Wa,--noexecstack -Wall -O3 -DOPENSSL_USE_NODELETE -DL_ENDIAN -DOPENSSL_PIC -DOPENSSL_CPUID_OBJ -DOPENSSL_IA32_SSE2 -DOPENSSL_BN_ASM_MONT -DOPENSSL_BN_ASM_MONT5 -DOPENSSL_BN_ASM_GF2m -DSHA1_ASM -DSHA256_ASM -DSHA512_ASM -DKECCAK1600_ASM -DRC4_ASM -DMD5_ASM -DAESNI_ASM -DVPAES_ASM -DGHASH_ASM -DECP_NISTZ256_ASM -DX25519_ASM -DPOLY1305_ASM -DNDEBUG
+OPENSSLDIR: "/usr/local/ssl"
+ENGINESDIR: "/usr/local/ssl/lib/engines-1.1"
+Seeding source: os-specific
+
+
+출처: https://blanche-star.tistory.com/entry/APM-설치-openssl-최신버전설치소스설치-shared설치?category=838270 [순백염소]
+https://projin.tistory.com/303
