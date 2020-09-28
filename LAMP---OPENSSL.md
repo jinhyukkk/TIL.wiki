@@ -1,4 +1,4 @@
-### Openssl 설치
+# Openssl 설치
 
 openssl 업데이트 → mysql설치 → apache설치 → php설치
 
@@ -51,19 +51,18 @@ https://www.openssl.org/source/
 [root@localhost openssl-1.1.1h]# make install
 
 ## 3. 기존 openssl 이름 변경
-# mv /usr/bin/openssl /usr/bin/openssl1.0.2k
+[root@localhost openssl-1.1.1h]# mv /usr/bin/openssl /usr/bin/openssl1.0.2k
 
 ## 4. 새로 설치한 버전 심볼릭 링크 생성
-# ln -s /usr/local/ssl/bin/openssl /usr/bin/openssl
+[root@localhost openssl-1.1.1h]# ln -s /usr/local/ssl/bin/openssl /usr/bin/openssl
 
 ## 5. 새로 설치한 라이브러리 등록
-
-# vi /etc/ld.so.conf.d/openssl-1.1.1h.conf (새로운파일 생성)
+[root@localhost openssl-1.1.1h]# vi /etc/ld.so.conf.d/openssl-1.1.1h.conf (새로운파일 생성)
 
 /usr/local/ssl/lib
 
 ## 6. 동적 링크 생성
-# ldconfig -v
+[root@localhost openssl-1.1.1h]# ldconfig -v
  
 
 openssl 업데이트 완료
