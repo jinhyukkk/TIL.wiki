@@ -12,7 +12,7 @@ openssl은 os를 minimal로 설치하더라도 반드시 설치가 되어있다.
  
 ## 1. Openssl 버전확인
 
-/# openssl version
+[root@localhost ~]#  openssl version
 
 OpenSSL 1.0.2k-fips  26 Jan 2017
 
