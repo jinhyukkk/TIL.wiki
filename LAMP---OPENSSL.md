@@ -50,7 +50,7 @@ https://www.openssl.org/source/
 
 [root@localhost openssl-1.1.1h]# make install
 
-3. 기존 openssl 이름 변경
+##3. 기존 openssl 이름 변경
 # mv /usr/bin/openssl /usr/bin/openssl1.0.2k
 
 4. 새로 설치한 버전 심볼릭 링크 생성
