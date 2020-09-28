@@ -81,8 +81,11 @@ export PATH
 ## 7.1  위에 만든 쉘스크립트를 실행해서 $PATH에 등록
 
 [root@localhost ~]# chmod +x /etc/profile.d/openssl.sh
+
 [root@localhost ~]# source /etc/profile.d/openssl.sh
+
 [root@localhost ~]# echo $PATH
+
 [root@localhost ~]# which openssl
 
 ## 8. Testing
