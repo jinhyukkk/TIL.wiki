@@ -16,9 +16,7 @@ openssl은 os를 minimal로 설치하더라도 반드시 설치가 되어있습�
  
 1. Openssl 버전확인
 
-우선 기존에 설치된 openssl version부터 확인해볼까요?
-
-# openssl version
+_openssl version_
 
 OpenSSL 1.0.2k-fips  26 Jan 2017
 
