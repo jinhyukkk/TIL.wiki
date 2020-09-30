@@ -2,7 +2,7 @@
 
 AWS에서 가져온 리눅스에 WinSCP와 PuTTY를 이용해서 LEMP환경을 구축하고, 
 
-### * 설치
+* ### 설치
 
 `sudo apt-get install phpmyadmin`
 
@@ -12,7 +12,7 @@ AWS에서 가져온 리눅스에 WinSCP와 PuTTY를 이용해서 LEMP환경을 �
 
 설치 끝
 
-### * 접속
+* ### 접속
 
 Configure Nginx
 
@@ -84,7 +84,7 @@ nginx 상태확인
     Jul 15 11:10:29 ubuntu1804 systemd[1]: nginx.service: Failed to parse PID from file /run/nginx.pid: Invalid argument
     Jul 15 11:10:29 ubuntu1804 systemd[1]: Started A high performance web server and a reverse proxy server.
 
-## * Access phpMyAdmin
+* ## Access phpMyAdmin
 
 phpMyAdmin 설치 완료됐고 웹브라우저에서 확인해보자
 
