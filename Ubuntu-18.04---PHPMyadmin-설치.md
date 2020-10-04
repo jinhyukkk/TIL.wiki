@@ -16,7 +16,7 @@ AWS에서 가져온 리눅스에 WinSCP와 PuTTY를 이용해서 LEMP환경을 �
 
 Configure Nginx
 
-sudo ln -s /etc/nginx/sites-available/phpmyadmin.conf /etc/nginx/sites-enabled/
+`sudo ln -s /etc/nginx/sites-available/phpmyadmin.conf /etc/nginx/sites-enabled/`
 
 * ## Access phpMyAdmin
 
