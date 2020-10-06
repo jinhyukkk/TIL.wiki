@@ -14,7 +14,11 @@ IP, Password 생성
 
 `create user '아이디'@'%' identified by '비밀번호';`
 
-%는 모든 권한
+%는 외부접근을 허용하는 것이고 localhost는 로컬서버에서만 접근이 가능하다.
+
+`select host, user from user'
+
+계정 생성이 잘 되었는지 확인
 
 권한부여
 
@@ -27,6 +31,18 @@ IP, Password 생성
 
 `mysql -u '아이디' -p`
 
+# 포트 개방, 주석처리
+
+AWS에서 3306에 대한 포트를 열어줘야한다.
+
+`sudo vi /etc/mysql/mysql.conf.d/mysqld.cnf`
+
+mysql 관리 파일에 들어가면 밑에 문장이 있을텐데 문장 앞에 #을 추가해서 주석 처리하자.
+
+`bind-address          = 127.0.0.1`
+
+위 문장이 주석처리가안되어 있으면 로컬에서만 접속이 가능하다.
+
 # MySQL 외부접속
 
 File -> New -> DataSouce -> MySQL
@@ -34,3 +50,5 @@ File -> New -> DataSouce -> MySQL
 host에 IP주소를 입력하면 port는 자동으로 변경된다.
 
 일반계정으로 User와 Password에 입력해주고 OK 누르면 연결 된다.
+
+출처: https://velog.io/@max9106/MySQL-%EC%9C%A0%EC%A0%80-%EC%83%9D%EC%84%B1-sgk5cplhit
