@@ -14,6 +14,8 @@ IP, Password 생성
 
 `create user '아이디'@'%' identified by '비밀번호';`
 
+%는 모든 권한
+
 권한부여
 
     grant all privileges on *.* to '아이디'@'%'; // 모든 데이터베이스의 모든 테이블에 대한 권한 부여(*.* 이 모든 테이블이란 뜻이다.) 
