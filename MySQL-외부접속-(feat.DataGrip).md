@@ -49,6 +49,16 @@ File -> New -> DataSouce -> MySQL
 
 host에 IP주소를 입력하면 port는 자동으로 변경된다.
 
-일반계정으로 User와 Password에 입력해주고 OK 누르면 연결 된다.
+일반계정으로 User와 Password에 입력해주고 밑에 Test Connection을 누르면 초록색 체크와 함께 밑에 문단처럼 뜨면 성공이다.
+
+    DBMS: MySQL (ver. 5.7.31-0ubuntu0.18.04.1)
+    Case sensitivity: plain=exact, delimited=exact
+    Driver: MySQL Connector/J (ver. mysql-connector-java-8.0.21 (Revision: 33f65445a1bcc544eb0120491926484da168f199), JDBC4.2)
+    Ping: 72 ms
+    SSL: yes
+
+위에 문단 말고 빨간글씨로 오류가 뜨면 실패한 것이다.
+
+나는 위에 방법들은 모두 실행 했는데도 불구하고 계속 해결이 안되서 이 문제 때문에 다시 인스턴스를 생성해서 만들었다.
 
 출처: https://velog.io/@max9106/MySQL-%EC%9C%A0%EC%A0%80-%EC%83%9D%EC%84%B1-sgk5cplhit
