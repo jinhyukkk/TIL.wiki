@@ -66,3 +66,15 @@ ALTER 문으로 테이블에 새로운 필드를 추가하거나 수정할 때�
 2. ALTER TABLE 테이블이름
 
    MODIFY COLUMN [CONSTRAINT 제약조건이름] PRIMARY KEY (필드이름)
+
+그리고 기존에 존재하는 필드에 PK가 하나 이상 존재하면 먼저 삭제를 하고 PK가 없는 상태에서 추가를 해야한다.
+
+primary key 삭제하기
+
+alter table 테이블명 drop primary key;
+
+
+primary key 추가하기
+
+alter table 테이블명 add primary key(컬럼명, 컬럼명);
+
