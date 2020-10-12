@@ -8,7 +8,7 @@ DataGrip을 기준으로 설명 할 것이고 WorkBench로도 가능하다.
 
 먼저 root로 접속
 
-`mysql -u root -p'
+`mysql -u root -p`
 
 IP, Password 생성
 
