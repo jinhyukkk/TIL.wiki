@@ -16,7 +16,7 @@ IP, Password 생성
 
 %는 외부접근을 허용하는 것이고 localhost는 로컬서버에서만 접근이 가능하다.
 
-`select host, user from user`
+`select host, user from user;`
 
 계정 생성이 잘 되었는지 확인
 
