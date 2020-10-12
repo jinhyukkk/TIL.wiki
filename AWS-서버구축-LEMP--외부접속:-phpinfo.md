@@ -28,7 +28,7 @@ Amazon Linux 인스턴스 사용자 계정관리에서 사용자이름을 확인
 
 `sudo apt update`
 
-'sudo apt install nginx'
+`sudo apt install nginx`
 
 HTTP 방화벽 개방
 
