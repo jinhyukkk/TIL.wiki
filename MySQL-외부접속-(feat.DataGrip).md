@@ -45,6 +45,10 @@ mysql 관리 파일에 들어가면 밑에 문장이 있을텐데 문장 앞에 
 
 위 문장이 주석처리가안되어 있으면 로컬에서만 접속이 가능하다.
 
+`sudo service mysql restart`
+
+mysql 재시작해주면 완성
+
 # MySQL 외부접속
 
 File -> New -> DataSouce -> MySQL
