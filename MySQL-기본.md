@@ -39,4 +39,7 @@ SELECT Manual
       | INTO var_name [, var_name] ...
     }
 
-## USE
+## INSERT INTO
+
+    INSERT [INTO] 테이블이름 [컬럼1[, 컬럼2] ...]
+    VALUES( 값1[, 값2] ...)
