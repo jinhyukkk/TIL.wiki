@@ -1,4 +1,4 @@
-## php 코딩 중에 Null 값을 확인하는 함수의 기준 정리해 봅니다.
+### php 코딩 중에 Null 값을 확인하는 함수의 기준 정리해 봅니다.
 
 
     값	       if($var)	isset	empty	is_null
