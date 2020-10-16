@@ -43,3 +43,9 @@ SELECT Manual
 
     INSERT [INTO] 테이블이름 [컬럼1[, 컬럼2] ...]
     VALUES( 값1[, 값2] ...)
+
+## UPDATE
+
+    UPDATE 테이블이름
+       SET 열1=값1, 열2=값2 ...
+       WHERE 조건;
