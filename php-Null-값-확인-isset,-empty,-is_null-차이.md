@@ -1,7 +1,7 @@
 ## php 코딩 중에 Null 값을 확인하는 함수의 기준 정리해 봅니다.
 
 
-    값	               if($var)	isset	empty	is_null
+    값	        if($var)	isset	empty	is_null
     $var=1	        TRUE	TRUE	FALSE	FALSE
     $var=””;	        FALSE	TRUE	TRUE	FALSE
     $var=”0”;	        FALSE	TRUE	TRUE	FALSE
