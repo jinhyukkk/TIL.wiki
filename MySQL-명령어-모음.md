@@ -32,25 +32,17 @@ ALTER 문으로 테이블에 새로운 필드를 추가하거나 수정할 때�
 
 문법
 
-1. ALTER TABLE 테이블이름
+1. `ALTER TABLE 테이블이름 ADD 필드이름 필드타입 PRIMARY KEY`
 
-   `ADD 필드이름 필드타입 PRIMARY KEY`
-
-2. ALTER TABLE 테이블이름
-
-   `ADD [CONSTRAINT 제약조건이름] PRIMARY KEY (필드이름)`
+2. `ALTER TABLE 테이블이름 ADD [CONSTRAINT 제약조건이름] PRIMARY KEY (필드이름)`
 
 또한, 기존에 존재하는 필드를 기본 키로 설정하는 문법은 다음과 같습니다.
 
 문법
 
-1. ALTER TABLE 테이블이름
+1. `ALTER TABLE 테이블이름 MODIFY COLUMN 필드이름 필드타입 PRIMARY KEY`
 
-   `MODIFY COLUMN 필드이름 필드타입 PRIMARY KEY`
-
-2. ALTER TABLE 테이블이름
-
-   `MODIFY COLUMN [CONSTRAINT 제약조건이름] PRIMARY KEY (필드이름)`
+2. `ALTER TABLE 테이블이름 MODIFY COLUMN [CONSTRAINT 제약조건이름] PRIMARY KEY (필드이름)`
 
 그리고 기존에 존재하는 필드에 PK가 하나 이상 존재하면 먼저 삭제를 하고 PK가 없는 상태에서 추가를 해야한다.
 
