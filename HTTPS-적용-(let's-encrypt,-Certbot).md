@@ -59,6 +59,8 @@ Nginx 테스트하고 재시작
 
 # HTTPS 방화벽 개방
 
+`ufw enable`
+
 `sudo ufw status`
 
 Output
